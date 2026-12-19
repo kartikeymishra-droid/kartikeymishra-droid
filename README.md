@@ -1,29 +1,43 @@
-# Hi, I'm Kartikey 👋
+# Hi, I’m Kartikey Mishra
 
-I study Mathematics (Operations Research & Statistics) and Business Administration at **Carnegie Mellon University** (May 2029). I build software where finance and technology meet: pricing engines, trading systems, and the full-stack apps around them.
+I study **Mathematics (Operations Research & Statistics) and Business Administration at Carnegie Mellon University**, graduating in **May 2029**. I build software for quantitative finance and event-driven systems, with an emphasis on understandable models, durable data flows, and tests that exercise real infrastructure.
 
-📫 [LinkedIn](https://linkedin.com/in/kartikeym1shra) · 🔍 Looking for **Summer 2027 software engineering internships**
+**Seeking Summer 2027 software engineering internships.** [Connect on LinkedIn](https://linkedin.com/in/kartikeym1shra)
 
-## Featured project
+## Featured engineering projects
 
-### [Interest Rate Hedging Analytics Platform](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform)
-`C#` `ASP.NET Core` `React` `TypeScript` `SQL Server` `Redis` `Docker`
+### [SOFR Studio / Interest Rate Hedging Analytics](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform)
+**C# · ASP.NET Core · React · TypeScript · SQL Server · Redis · Docker**
 
-A full-stack app that values interest rate swaps, caps, and floors from a bootstrapped SOFR curve.
-- SOFR curve bootstrapping, swap pricing with key-rate DV01, and Bachelier (normal-model) cap/floor pricing with analytic vega
-- ASP.NET Core REST API with a SQL Server schema built in Entity Framework Core, and curve builds cached in Redis to avoid repricing
-- Tested with xUnit and Moq, using TDD; CI pipelines for GitHub Actions and GitLab CI, with containerized builds
+An interactive workbench for building SOFR curves, pricing swaps/caps/floors, measuring portfolio risk, and fitting hedges.
+
+- Pure C# numerical domain: curve calibration, Bachelier pricing, quote-bumped DV01, and pivoted-QR hedge fitting.
+- React experiments expose payment traces, curve previews, scenario P&L, and residual risk; saved data uses EF Core and revisioned Redis caching.
+- 75 backend tests and 14 frontend workflow tests; SQL/Redis/HTTP integration tests use real containers.
+
+[Pricing implementation](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform/blob/main/src/Hedging.Domain/Pricing/SwapPricer.cs) · [Risk and hedging](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform/tree/main/src/Hedging.Domain/Risk) · [Run locally](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform#run-the-workspace)
+
+### [Event-Driven Order Matching](https://github.com/kartikeymishra-droid/event-driven-order-matching)
+**C# / .NET · SQL Server · RabbitMQ · Redis · Docker**
+
+A portfolio exchange simulator that separates command acceptance, price-time-priority matching, and market-data projections.
+
+- SQL-backed command acceptance and an outbox connect the API, matching engine, and market-data service.
+- Explicit idempotency, replay, duplicate-delivery handling, Redis projections, and SSE snapshots.
+- Verification notes cover unit tests, isolated infrastructure tests, broker-outage recovery, and restart scenarios. It is a simulator; no production throughput claims are made.
+
+[Architecture and demo](https://github.com/kartikeymishra-droid/event-driven-order-matching#readme) · [Verification evidence](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/main/docs/verification.md) · [Design decisions](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/main/docs/design-decisions.md)
 
 ## Other work
 
-- **Tether: AI Group Trip Planner**: won Cursor's *Best API Use* award at HackCMU. A live trip planner that turns a group chat into one shared itinerary (TypeScript, React, Firebase, Grok API).
-- **7-Stage Rubik's Cube Solver and Tutor**: an interactive 3D cube in Three.js that teaches any scramble move by move, tested with Vitest and Cypress.
-- **Event-Driven Order Matching Microservices** *(in progress)*: C# .NET services that enforce price-time priority over RabbitMQ, with SQL Server and Redis.
+- **Tether / AI Group Trip Planner:** turns a group chat into a shared itinerary using TypeScript, React, Firebase, and the Grok API. Won Cursor’s *Best API Use* award at HackCMU.
+- **7-Stage Rubik’s Cube Solver and Tutor:** an interactive Three.js cube that teaches solutions move by move, tested with Vitest and Cypress.
 
-## Toolbox
+## Technical interests
 
-**Languages:** C#, Python, TypeScript, JavaScript, C, C++, SQL
-**Frameworks:** .NET, ASP.NET Core, Entity Framework Core, React, xUnit, Moq, Cypress, NumPy, SciPy
-**Tools:** Git, GitHub Actions, GitLab CI, Docker, SQL Server, Redis, RabbitMQ
+**Languages:** C#, Python, TypeScript, JavaScript, C, C++, SQL  
+**Application engineering:** .NET, ASP.NET Core, EF Core, React, REST APIs, event-driven systems  
+**Data and infrastructure:** SQL Server, Redis, RabbitMQ, Docker, GitHub Actions  
+**Testing and numerical tools:** xUnit, Moq, NSubstitute, Vitest, Cypress, NumPy, SciPy
 
-🏆 Jane Street Estimathon winner · 4x AIME qualifier
+Jane Street Estimathon winner · 4× AIME qualifier
