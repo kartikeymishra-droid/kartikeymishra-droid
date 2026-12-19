@@ -1,32 +1,32 @@
-# Hi, I’m Kartikey Mishra
+# Kartikey Mishra
 
-I study **Mathematics (Operations Research & Statistics) and Business Administration at Carnegie Mellon University**, graduating in **May 2029**. I build software for quantitative finance and event-driven systems, with an emphasis on understandable models, durable data flows, and tests that exercise real infrastructure.
+Carnegie Mellon University student studying Mathematics (Operations Research & Statistics) and Business Administration, graduating May 2029. Seeking **Summer 2027 software engineering internships**.
 
-**Seeking Summer 2027 software engineering internships.** [Connect on LinkedIn](https://linkedin.com/in/kartikeym1shra)
+I build C#/.NET backend systems and finance-focused software, with an emphasis on deterministic algorithms, reliable event processing, and tests you can run locally.
 
-## Featured engineering projects
+[LinkedIn](https://linkedin.com/in/kartikeym1shra)
 
-### [SOFR Studio / Interest Rate Hedging Analytics](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform)
-**C# · ASP.NET Core · React · TypeScript · SQL Server · Redis · Docker**
-
-An interactive workbench for building SOFR curves, pricing swaps/caps/floors, measuring portfolio risk, and fitting hedges.
-
-- Pure C# numerical domain: curve calibration, Bachelier pricing, quote-bumped DV01, and pivoted-QR hedge fitting.
-- React experiments expose payment traces, curve previews, scenario P&L, and residual risk; saved data uses EF Core and revisioned Redis caching.
-- 75 backend tests and 14 frontend workflow tests; SQL/Redis/HTTP integration tests use real containers.
-
-[Pricing implementation](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform/blob/main/src/Hedging.Domain/Pricing/SwapPricer.cs) · [Risk and hedging](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform/tree/main/src/Hedging.Domain/Risk) · [Run locally](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform#run-the-workspace)
+## Featured projects
 
 ### [Event-Driven Order Matching](https://github.com/kartikeymishra-droid/event-driven-order-matching)
-**C# / .NET · SQL Server · RabbitMQ · Redis · Docker**
 
-A portfolio exchange simulator that separates command acceptance, price-time-priority matching, and market-data projections.
+**C# · .NET 10 · RabbitMQ · SQL Server · Redis · Docker · xUnit · NSubstitute**
 
-- SQL-backed command acceptance and an outbox connect the API, matching engine, and market-data service.
-- Explicit idempotency, replay, duplicate-delivery handling, Redis projections, and SSE snapshots.
-- Verification notes cover unit tests, isolated infrastructure tests, broker-outage recovery, and restart scenarios. It is a simulator; no production throughput claims are made.
+A simulated exchange with REST order entry, price-time matching, durable command processing, and live market data over SSE.
 
-[Architecture and demo](https://github.com/kartikeymishra-droid/event-driven-order-matching#readme) · [Verification evidence](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/main/docs/verification.md) · [Design decisions](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/main/docs/design-decisions.md)
+- Sorted price levels and FIFO queues implement limit, market, partial-fill, and cancellation behavior.
+- SQL outboxes, idempotency keys, deterministic replay, and bounded failure handling address retries and restarts.
+- 16 tests passed locally against a disposable Docker environment; the scripted demo checks matching, duplicate safety, engine recovery, and Redis rebuild.
+
+[Architecture & demo](https://github.com/kartikeymishra-droid/event-driven-order-matching#run-locally) · [Verification evidence](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/master/docs/verification.md) · [Design tradeoffs](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/master/docs/design-decisions.md)
+
+### [Interest Rate Hedging Analytics Platform](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform)
+
+**C# · ASP.NET Core · React · TypeScript**
+
+A finance analytics portfolio project implementing SOFR curve calibration, swap pricing with DV01, and Bachelier cap/floor pricing. The repository documents the implemented pricing foundation and subsequent persistence/portfolio work separately.
+
+[Implementation & setup](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform#readme)
 
 ## Other work
 
