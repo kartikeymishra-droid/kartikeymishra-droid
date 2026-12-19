@@ -20,13 +20,16 @@ A simulated exchange with REST order entry, price-time matching, durable command
 
 [Architecture & demo](https://github.com/kartikeymishra-droid/event-driven-order-matching#run-locally) · [Verification evidence](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/master/docs/verification.md) · [Design tradeoffs](https://github.com/kartikeymishra-droid/event-driven-order-matching/blob/master/docs/design-decisions.md)
 
-### [Interest Rate Hedging Analytics Platform](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform)
+### [SOFR Studio / Interest Rate Hedging Analytics](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform)
+**C# Â· ASP.NET Core Â· React Â· TypeScript Â· SQL Server Â· Redis Â· Docker**
 
-**C# · ASP.NET Core · React · TypeScript**
+An interactive workbench for building SOFR curves, pricing swaps/caps/floors, measuring portfolio risk, and fitting hedges.
 
-A finance analytics portfolio project implementing SOFR curve calibration, swap pricing with DV01, and Bachelier cap/floor pricing. The repository documents the implemented pricing foundation and subsequent persistence/portfolio work separately.
+- Pure C# numerical domain: curve calibration, Bachelier pricing, quote-bumped DV01, and pivoted-QR hedge fitting.
+- React experiments expose payment traces, curve previews, scenario P&L, and residual risk; saved data uses EF Core and revisioned Redis caching.
+- 75 backend tests and 14 frontend workflow tests; SQL/Redis/HTTP integration tests use real containers.
 
-[Implementation & setup](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform#readme)
+[Pricing implementation](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform/blob/main/src/Hedging.Domain/Pricing/SwapPricer.cs) Â· [Risk and hedging](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform/tree/main/src/Hedging.Domain/Risk) Â· [Run locally](https://github.com/kartikeymishra-droid/interest-rate-hedging-analytics-platform#run-the-workspace)
 
 ## Other work
 
